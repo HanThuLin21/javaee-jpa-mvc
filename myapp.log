@@ -1,0 +1,128 @@
+2026-05-19T00:00:06.895+06:30  INFO 18100 --- [javaee-jpa-mvc] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-19T00:00:06.903+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-40] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-19T00:00:06.912+06:30  INFO 18100 --- [javaee-jpa-mvc] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-19T00:00:06.913+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-40] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:06.915+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-40] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
+2026-05-19T00:00:06.945+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-40] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
+2026-05-19T00:00:07.030+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Starting JavaeeJpaMvcApplication using Java 21.0.9 with PID 18100 (C:\SpringBoot SST\javaee-jpa-mvc\target\classes started by Han Thu Lin in C:\SpringBoot SST\javaee-jpa-mvc)
+2026-05-19T00:00:07.031+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-19T00:00:07.167+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-19T00:00:07.188+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 6 JPA repository interfaces.
+2026-05-19T00:00:07.262+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-05-19T00:00:07.273+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-19T00:00:07.273+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-05-19T00:00:07.292+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 259 ms
+2026-05-19T00:00:07.336+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-19T00:00:07.363+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-19T00:00:07.364+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Starting...
+2026-05-19T00:00:07.379+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-12 - Added connection com.mysql.cj.jdbc.ConnectionImpl@17e1202b
+2026-05-19T00:00:07.379+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Start completed.
+2026-05-19T00:00:07.381+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/javaee8_batch]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: javaee8_batch/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-19T00:00:07.470+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-19T00:00:07.491+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:07.606+06:30  WARN 18100 --- [javaee-jpa-mvc] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-19T00:00:07.734+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+2026-05-19T00:00:07.737+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Started JavaeeJpaMvcApplication in 0.729 seconds (process running for 608.714)
+2026-05-19T00:00:07.739+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-19T00:00:27.553+06:30  INFO 18100 --- [javaee-jpa-mvc] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-19T00:00:27.555+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-44] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-19T00:00:27.579+06:30  INFO 18100 --- [javaee-jpa-mvc] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-19T00:00:27.582+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-44] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:27.584+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-44] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown initiated...
+2026-05-19T00:00:27.589+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-44] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown completed.
+2026-05-19T00:00:27.667+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Starting JavaeeJpaMvcApplication using Java 21.0.9 with PID 18100 (C:\SpringBoot SST\javaee-jpa-mvc\target\classes started by Han Thu Lin in C:\SpringBoot SST\javaee-jpa-mvc)
+2026-05-19T00:00:27.667+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-19T00:00:27.791+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-19T00:00:27.814+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 6 JPA repository interfaces.
+2026-05-19T00:00:27.869+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-05-19T00:00:27.870+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-19T00:00:27.870+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-05-19T00:00:27.884+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 215 ms
+2026-05-19T00:00:27.915+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-19T00:00:27.935+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-19T00:00:27.936+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Starting...
+2026-05-19T00:00:27.947+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-13 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2cab3447
+2026-05-19T00:00:27.947+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Start completed.
+2026-05-19T00:00:27.950+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/javaee8_batch]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: javaee8_batch/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-19T00:00:28.045+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-19T00:00:28.069+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:28.185+06:30  WARN 18100 --- [javaee-jpa-mvc] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-19T00:00:28.301+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+2026-05-19T00:00:28.304+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Started JavaeeJpaMvcApplication in 0.659 seconds (process running for 629.281)
+2026-05-19T00:00:28.305+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-19T00:00:58.914+06:30  INFO 18100 --- [javaee-jpa-mvc] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-19T00:00:58.915+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-48] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-19T00:00:58.924+06:30  INFO 18100 --- [javaee-jpa-mvc] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-19T00:00:58.924+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-48] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:58.925+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-48] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown initiated...
+2026-05-19T00:00:58.931+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-48] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Shutdown completed.
+2026-05-19T00:00:58.989+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Starting JavaeeJpaMvcApplication using Java 21.0.9 with PID 18100 (C:\SpringBoot SST\javaee-jpa-mvc\target\classes started by Han Thu Lin in C:\SpringBoot SST\javaee-jpa-mvc)
+2026-05-19T00:00:58.989+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-05-19T00:00:59.080+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-19T00:00:59.097+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 6 JPA repository interfaces.
+2026-05-19T00:00:59.149+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8090 (http)
+2026-05-19T00:00:59.149+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-19T00:00:59.149+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-05-19T00:00:59.189+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 198 ms
+2026-05-19T00:00:59.307+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-19T00:00:59.359+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-19T00:00:59.359+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Starting...
+2026-05-19T00:00:59.384+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-14 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2c88dbe0
+2026-05-19T00:00:59.384+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Start completed.
+2026-05-19T00:00:59.384+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/javaee8_batch]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: javaee8_batch/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-19T00:00:59.597+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-19T00:00:59.620+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:00:59.910+06:30  WARN 18100 --- [javaee-jpa-mvc] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-19T00:01:00.536+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8090 (http) with context path '/'
+2026-05-19T00:01:00.551+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] c.turing.demo.JavaeeJpaMvcApplication    : Started JavaeeJpaMvcApplication in 1.578 seconds (process running for 661.53)
+2026-05-19T00:01:00.559+06:30  INFO 18100 --- [javaee-jpa-mvc] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-05-19T00:01:03.451+06:30  INFO 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-19T00:01:03.451+06:30  INFO 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-19T00:01:03.451+06:30  INFO 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-19T00:01:03.478+06:30 DEBUG 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] org.hibernate.SQL                        : select m1_0.id,m1_0.created_at,m1_0.genre,md1_0.id,md1_0.created_at,md1_0.details,md1_0.updated_at,m1_0.title,m1_0.updated_at,m1_0.year from movie m1_0 left join movie_detail md1_0 on m1_0.id=md1_0.movie_id where m1_0.id=?
+2026-05-19T00:01:03.480+06:30 TRACE 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-19T00:01:03.500+06:30 DEBUG 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] org.hibernate.SQL                        : select a1_0.movie_id,a1_1.id,TIMESTAMPDIFF(YEAR, a1_1.birth_day, CURDATE()),a1_1.birth_day,a1_1.created_at,a1_1.first_name,concat(a1_1.first_name,' ',a1_1.last_name),a1_1.gender,a1_1.last_name,a1_1.updated_at from actor_in_movie a1_0 join actor a1_1 on a1_1.id=a1_0.actor_id where a1_0.movie_id=?
+2026-05-19T00:01:03.500+06:30 TRACE 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-2] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-19T00:01:12.949+06:30 DEBUG 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-3] org.hibernate.SQL                        : select m1_0.id,m1_0.created_at,m1_0.genre,md1_0.id,md1_0.created_at,md1_0.details,md1_0.updated_at,m1_0.title,m1_0.updated_at,m1_0.year from movie m1_0 left join movie_detail md1_0 on m1_0.id=md1_0.movie_id where m1_0.id=?
+2026-05-19T00:01:12.949+06:30 TRACE 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-19T00:01:12.961+06:30 DEBUG 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-3] org.hibernate.SQL                        : select a1_0.movie_id,a1_1.id,TIMESTAMPDIFF(YEAR, a1_1.birth_day, CURDATE()),a1_1.birth_day,a1_1.created_at,a1_1.first_name,concat(a1_1.first_name,' ',a1_1.last_name),a1_1.gender,a1_1.last_name,a1_1.updated_at from actor_in_movie a1_0 join actor a1_1 on a1_1.id=a1_0.actor_id where a1_0.movie_id=?
+2026-05-19T00:01:12.964+06:30 TRACE 18100 --- [javaee-jpa-mvc] [http-nio-8090-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [1]
+2026-05-19T00:02:50.357+06:30  INFO 18100 --- [javaee-jpa-mvc] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-05-19T00:02:50.359+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-52] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-19T00:02:50.374+06:30  INFO 18100 --- [javaee-jpa-mvc] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-19T00:02:50.377+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-52] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-19T00:02:50.378+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-52] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown initiated...
+2026-05-19T00:02:50.382+06:30  INFO 18100 --- [javaee-jpa-mvc] [Thread-52] com.zaxxer.hikari.HikariDataSource       : HikariPool-14 - Shutdown completed.
